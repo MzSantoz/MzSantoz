@@ -1,57 +1,50 @@
-### Welcome, I`m Moisés Santos - DevOps/Cloud Engineer and Project Manager 👋
-![](https://visitor-badge.laobi.icu/badge?page_id=MzSantoz.MzSantoz)[![Github](https://img.shields.io/github/followers/MzSantoz?label=Follow&style=social)](https://github.com/MzSantoz)
+# Moisés Santos
 
-- 🌱 I’m currently improving my leadership skills and re-studying Kubernetes from a deeper side.
-- 👯 I’m looking to collaborate with anyone on any project (and translating to pt-br too)
-- 💬 I can help you with:
-  - AWS Architecturing (Ec2, Sec Groups, VPC, ECS, EKS, CodeDeploy, CloudFront, CodeBuild, S3, IAM, Cloudformation, Lambda, API Gateway...)
-  - Discussing CI/CD strategies for your app
-  - Creating lightweight and stunning Dockerfiles
-  - A little bit of Terraform
-  - Talking about AWS cost-saving setups
-- 📫 How to reach me: [Twitter - @mzsantoz](https://www.twitter.com/mzsantoz) and [E-mail - me@mzsantoz.com](mailto:me@mzsantoz.com)
-- ⚡ Fun fact: I play PUBG and CS:GO sometimes, add me in [Steam](https://steamcommunity.com/id/mzsantoz/) to play together =D
+**Senior Platform Engineer and DevSecOps Lead.** I build AWS and Kubernetes platforms, and the delivery, security and compliance practices around them.
 
-### 💻 Skills:
-- ![DevOps](https://img.shields.io/badge/-DevOps-yellowgreen) ![Linux](https://img.shields.io/badge/-Linux-FCC624?&logo=linux&logoColor=FFFFFF) ![CI/CD](https://img.shields.io/badge/-CI/CD-yellowgreen) ![Monitoring](https://img.shields.io/badge/-Monitoring-red) ![Automation](https://img.shields.io/badge/-Automation-green) ![Network](https://img.shields.io/badge/-Network-brightgreen?&logo=Network&logoColor=FFFFFF)
+12 years in cloud infrastructure, across fintech, gaming, travel and cybersecurity.
 
-PS.: Skill Mode Inspiration - [@gb8may](https://www.github.com/gb8may)
+[LinkedIn](https://www.linkedin.com/in/mzsantoz/) · [Email](mailto:me@mzsantoz.com)
 
+## Selected work
 
-### 🧰 Languages and Tools:
-<p align="left">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terraform/terraform.png" alt="TerraForm" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/docker/docker.png" alt="Docker" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kubernetes/kubernetes.png" alt="Kubernetes" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/aws/aws.png" alt="AWS" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="mysql" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="PostgreSQL" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="NodeJS" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/django/django.png" alt="Django" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tailwind/tailwind.png" alt="TailWindCSS" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/ansible/ansible.png" alt="Ansible" height="40" style="vertical-align:top; margin:4px">
-</p>
+| Where | What I did | Result |
+|---|---|---|
+| **FanDuel** (via Mindera) | Led the cloud architecture to move 300+ Java microservices from EC2 to EKS, with Terraform and ArgoCD | 42% lower compute cost, 99.99% uptime |
+| **Sigtech AI** (via Out.Cloud) | Architected a Kubernetes CI/CD platform with self-hosted GitHub Actions | Deploys cut from 45 to 4 minutes, 200+ a day |
+| **TUI Group** (via COCUS AG) | Automated the mobile delivery lifecycle across AWS and Azure | $1.2M saved per year on infrastructure |
+| **Feroot Security** | Own AWS infrastructure, DevOps, security and GRC | Led SOC 2 Type 2 and PCI DSS |
 
-### Useful stats and informations
-[![MzSantoz's GitHub stats](https://github-readme-stats.vercel.app/api?username=MzSantoz&show_icons=true&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
+## What I work with
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MzSantoz&theme=dracula&exclude_repo=awesome-compose,cka&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+- **Cloud:** AWS (EKS, ECS, Lambda, Kinesis, API Gateway), GCP, Azure
+- **Platform:** Kubernetes, Terraform, Terragrunt, ArgoCD, Istio, KEDA, Docker
+- **Delivery:** GitHub Actions, Jenkins, Buildkite, Bitrise
+- **Observability:** OpenTelemetry, Prometheus, Grafana, Loki, Datadog
+- **Security and compliance:** SOC 2, PCI DSS, Vanta, SSO/SAML, Okta, Ory
+- **Languages:** Go, Python, TypeScript, Bash
 
-### Latest Repositories
+## Projects
 
-<a href="https://github.com/mzsantoz/aws-ec2-clitool">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MzSantoz&repo=aws-ec2-clitool&theme=dracula" />
-</a>
-<a href="https://github.com/mzsantoz/ec2-pgadmin">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MzSantoz&repo=ec2-pgadmin&theme=dracula" />
-</a>
-<a href="https://github.com/mzsantoz/awesome-compose">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MzSantoz&repo=awesome-compose&theme=dracula" />
-</a>
-<a href="https://github.com/mzsantoz/kubernetes-deploy-go">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=MzSantoz&repo=kubernetes-deploy-go&theme=dracula" />
-</a>
+**CarFlipper** (2025 to 2026, retired). An AI product that watched car marketplaces and alerted buyers to good deals. I designed, built and ran it.
+
+```mermaid
+flowchart LR
+    Web["Web app<br/>Next.js"] --> API["API and search workers<br/>Go"]
+    Bot["Telegram bot<br/>Node.js"] --> Crawler["Crawler<br/>Python, FastAPI"]
+    API --> Crawler
+    API --> Data[("MongoDB<br/>Redis")]
+    Bot --> Data
+    Crawler --> Data
+    API --> LLM["LLMs<br/>Claude, OpenAI"]
+    Bot --> LLM
+    Bot -. metrics and logs .-> Obs["Prometheus<br/>Grafana, Loki"]
+```
+
+**[ec2-pgadmin](https://github.com/MzSantoz/ec2-pgadmin)** (2022). Terraform module that runs pgAdmin in containers on private EC2 instances behind a load balancer, with RDS and shared EFS storage.
+
+## Outside work
+
+I mentor junior developers from low-income backgrounds, free of charge, to build a portfolio and land their first job. I also train Muay Thai and like cars a bit too much.
+
+Portuguese (native), English (fluent), Spanish (basic).
